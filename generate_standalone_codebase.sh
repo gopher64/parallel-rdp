@@ -65,7 +65,6 @@ echo "=== Compiling to SPIR-V ... ==="
 slangmosh --strip -O --namespace RDP parallel-rdp/shaders/slangmosh.json --output "$OUTDIR/parallel-rdp/shaders/slangmosh.hpp"
 echo "=== Done! ==="
 
-patch $OUTDIR/util/timer.cpp patches/timer.patch
 patch $OUTDIR/vulkan/device.cpp patches/turnip.patch
 patch -d $OUTDIR -p1 < patches/descriptor.patch
 patch $OUTDIR/vulkan/context.cpp patches/android.patch
